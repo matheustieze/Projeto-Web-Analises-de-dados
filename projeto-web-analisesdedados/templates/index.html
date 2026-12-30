@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Análises de Dados</title>
+</head>
+<body>
+    <div class="container" style="display: flex; flex-direction:column; align-items: center;">
+        <form action="/perguntar" method="post" enctype="multipart/form-data">
+        <input type="file" name="arquivo" accept=".csv" required>
+        <button>Enviar</button>
+        </form>
+        <h2>Atenção:</h2>
+        <ul>
+            <li>Arquivo em formato ".csv".</li>
+            <li>Conter colunas "categoria" e "valor".</li>
+            <li>Após o anexo do arquivo, clicar em Enviar.</li>
+        </ul>
+    </div>
+    
+
+</body>
+</html>
