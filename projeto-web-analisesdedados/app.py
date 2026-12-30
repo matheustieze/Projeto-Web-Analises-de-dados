@@ -10,7 +10,7 @@ def inicio():
     return render_template("index.html")
 
 #Metodo Post é usado para enviar dados, como a pergunta e o arquivo
-@app.route("/perguntar", methods=["POST"])
+@app.route("/analisar", methods=["POST"])
 
 #Pega o arquivo enviado e o transforma em um DataFrame, a tabela do pandas
 def perguntar():
